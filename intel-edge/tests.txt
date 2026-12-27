@@ -1,0 +1,5 @@
+PASS   reading.txt             inside
+PASS   logs/day1.txt           inside
+PASS   ../outside.txt          outside
+PASS   logs/../../other        outside
+4 of 4 sample paths classified correctly.

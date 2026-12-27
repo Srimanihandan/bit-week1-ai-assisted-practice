@@ -1,0 +1,7 @@
+PASS   shortage         ([3, 4, 2], 0, 3)
+PASS   exact stock      ([2, 3], 0, 0)
+PASS   surplus          ([1, 2], 4, 0)
+PASS   no requests      ([], 5, 0)
+PASS   zero stock       ([0, 0], 0, 10)
+PASS   negative input   Counts cannot be negative
+6 of 6 cases passed.

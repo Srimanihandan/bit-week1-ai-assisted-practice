@@ -1,0 +1,6 @@
+PASS   sample           [4, 3, 70, 90, 2]
+PASS   empty input      [0, 0, None, None, 0]
+PASS   limits           [2, 0, 50, 100, 1]
+PASS   all invalid      [0, 3, None, None, 0]
+PASS   threshold        [3, 0, 80, 81, 2]
+5 of 5 cases passed.

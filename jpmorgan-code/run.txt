@@ -1,0 +1,5 @@
+School requests: [3, 4, 5]
+Starting stock: 9
+Kits issued by school: [3, 4, 2]
+Stock left: 0
+Unmet demand: 3

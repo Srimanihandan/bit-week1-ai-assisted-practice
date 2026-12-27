@@ -1,0 +1,6 @@
+Sample readings: [42, None, 80, -1, 68, 90, 101]
+valid count              4
+rejected count           3
+mean                     70
+peak                     90
+values at or above 80    2

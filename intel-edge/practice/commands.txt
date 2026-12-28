@@ -1,0 +1,14 @@
++ mkdir edge
++ cd edge
++ printf A1=27\n
++ ls
+reading.txt
++ cat reading.txt
+A1=27
++ mv reading.txt checked.txt
++ ls
+checked.txt
++ test -f checked.txt
++ cd ..
++ set +x
+File navigation and rename passed.

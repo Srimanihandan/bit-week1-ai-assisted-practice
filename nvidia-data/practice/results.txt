@@ -1,0 +1,7 @@
+28 December 2026 | AI-assisted Python 3.12.16 run on Linux
+1. Filter readings | [42, 80, 68, 90] | 3/3 passed
+2. Count readings by band | (1, 1, 2) | 3/3 passed
+3. Average valid readings | 70.0 | 3/3 passed
+4. Longest high streak | 3 | 3/3 passed
+5. Remove duplicate IDs | ['A1', 'B2', 'C3'] | 3/3 passed
+15/15 program checks passed. These are software tests.
